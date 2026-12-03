@@ -1,0 +1,920 @@
+2026-12-03 20:28:22,671 - twitch_bot - INFO - ALBOTKEINSTEIN INITIALIZING ANEW!
+###############################################################################
+2026-12-03 20:28:22,781 - twitch_bot - INFO - utils/OverlayBridge=>Initializing overlay bridge
+2026-12-03 20:28:22,782 - twitch_bot - INFO - AlbotBrain:Overlay bridge created
+2026-12-03 20:28:22,786 - twitch_bot - INFO - utils/OverlayWindow=>Initializing overlay window
+2026-12-03 20:28:22,788 - twitch_bot - INFO - utils/AnimationManager=>Initializing animation manager
+2026-12-03 20:28:22,922 - twitch_bot - INFO - utils/OverlayWindow=>Overlay window initialized at 480x350
+2026-12-03 20:28:22,923 - twitch_bot - INFO - utils/OverlayWindow=>Text area: 80px, GIF area: 270px
+2026-12-03 20:28:22,923 - twitch_bot - INFO - utils/OverlayWindow=>Bridge connected
+2026-12-03 20:28:22,923 - twitch_bot - INFO - AlbotBrain:Overlay window created and connected to bridge
+2026-12-03 20:28:22,923 - twitch_bot - INFO - commands/command_handler.Command_central=>Reading ./commands/command_files/Normal_commands.csv
+2026-12-03 20:28:22,935 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='HOWDY', type='RE', allprivileges_to_run=['EVERYBODY'], response='"Hi there! Hope you're having a great day! <3"', priority='NORMAL
+2026-12-03 20:28:22,936 - twitch_bot - INFO - commands/command_handler.Command_central=>Reading ./commands/command_files/Advanced_commands.csv
+2026-12-03 20:28:22,950 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SLEEP', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"I'll go and relax for now! Be back later! <3"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SILENCE', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"I'll go and relax for now! Be back later! <3"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='AWAKE', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"Ah! I'm back again. Missed me? :D"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='WAKEUP', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"Ah! I'm back again. Missed me? :D"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='UNSLEEP', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"Ah! I'm back again. Missed me? :D"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='ALBOTREST', type='CMD', allprivileges_to_run=['TSTWTMEMBERS'], response='"Alright, I'm outta here! Have a great time everyone! Miss you! <3"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SHUTDOWN', type='CMD', allprivileges_to_run=['TSTWTMEMBERS'], response='"Alright, I'm outta here! Have a great time everyone! Miss you! <3"', priority='HIGH
+2026-12-03 20:28:22,951 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='QUIT', type='CMD', allprivileges_to_run=['TSTWTMEMBERS'], response='"Alright, I'm outta here! Have a great time everyone! Miss you! <3"', priority='HIGH
+2026-12-03 20:28:22,953 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SO', type='SO', allprivileges_to_run=['TSTWTMEMBERS', 'MODS'], response='"Will be made in command_handler"', priority='NORMAL
+2026-12-03 20:28:22,953 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='GREETINGS', type='OVERLAY', allprivileges_to_run=['TSTWTMEMBERS', 'MODS', 'SUBSCRIBERS'], response='""', priority='HIGH
+2026-12-03 20:28:22,953 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='FOLLOWNUMBER', type='ADVANCED', allprivileges_to_run=['EVERYONE'], response='"Will be made in command_handler"', priority='NORMAL
+2026-12-03 20:28:22,953 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='REFRESH', type='ADVANCED', allprivileges_to_run=['TSTWTMEMBERS'], response='"Will be made in command_handler"', priority='NORMAL
+2026-12-03 20:28:22,953 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='HALLOWEEN', type='cmd', allprivileges_to_run=['TSTWTMEMBERS', 'MODS'], response='"Will be made in command_handler"', priority='HIGH
+2026-12-03 20:28:22,954 - twitch_bot - INFO - commands/command_handler.Command_central=>Command_central successfully initialized!
+2026-12-03 20:28:22,954 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>Command_central successfully initialized!
+2026-12-03 20:28:22,954 - twitch_bot - INFO - commands/command_handler.Command_central=>Reading ./commands/command_files/Normal_commands.csv
+2026-12-03 20:28:22,954 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='HOWDY', type='RE', allprivileges_to_run=['EVERYBODY'], response='"Hi there! Hope you're having a great day! <3"', priority='NORMAL
+2026-12-03 20:28:22,955 - twitch_bot - INFO - commands/command_handler.Command_central=>Reading ./commands/command_files/Advanced_commands.csv
+2026-12-03 20:28:22,955 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SLEEP', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"I'll go and relax for now! Be back later! <3"', priority='HIGH
+2026-12-03 20:28:22,955 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SILENCE', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"I'll go and relax for now! Be back later! <3"', priority='HIGH
+2026-12-03 20:28:22,956 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='AWAKE', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"Ah! I'm back again. Missed me? :D"', priority='HIGH
+2026-12-03 20:28:22,956 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='WAKEUP', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"Ah! I'm back again. Missed me? :D"', priority='HIGH
+2026-12-03 20:28:22,956 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='UNSLEEP', type='cmd', allprivileges_to_run=['TSTWTMEMBERS'], response='"Ah! I'm back again. Missed me? :D"', priority='HIGH
+2026-12-03 20:28:22,957 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='ALBOTREST', type='CMD', allprivileges_to_run=['TSTWTMEMBERS'], response='"Alright, I'm outta here! Have a great time everyone! Miss you! <3"', priority='HIGH
+2026-12-03 20:28:22,957 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SHUTDOWN', type='CMD', allprivileges_to_run=['TSTWTMEMBERS'], response='"Alright, I'm outta here! Have a great time everyone! Miss you! <3"', priority='HIGH
+2026-12-03 20:28:22,957 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='QUIT', type='CMD', allprivileges_to_run=['TSTWTMEMBERS'], response='"Alright, I'm outta here! Have a great time everyone! Miss you! <3"', priority='HIGH
+2026-12-03 20:28:22,957 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='SO', type='SO', allprivileges_to_run=['TSTWTMEMBERS', 'MODS'], response='"Will be made in command_handler"', priority='NORMAL
+2026-12-03 20:28:22,957 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='GREETINGS', type='OVERLAY', allprivileges_to_run=['TSTWTMEMBERS', 'MODS', 'SUBSCRIBERS'], response='""', priority='HIGH
+2026-12-03 20:28:22,957 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='FOLLOWNUMBER', type='ADVANCED', allprivileges_to_run=['EVERYONE'], response='"Will be made in command_handler"', priority='NORMAL
+2026-12-03 20:28:22,958 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='REFRESH', type='ADVANCED', allprivileges_to_run=['TSTWTMEMBERS'], response='"Will be made in command_handler"', priority='NORMAL
+2026-12-03 20:28:22,958 - twitch_bot - INFO - commands/command_handler.Command_central=>New command added: calling='HALLOWEEN', type='cmd', allprivileges_to_run=['TSTWTMEMBERS', 'MODS'], response='"Will be made in command_handler"', priority='HIGH
+2026-12-03 20:28:22,973 - twitch_bot - INFO - AlbotBrain:start:Albot brain starting up!
+2026-12-03 20:28:22,973 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_gif_setup:Running GIF-setup.
+2026-12-03 20:28:22,973 - twitch_bot - INFO - utils/GifHandler=>setup:Setup running!
+2026-12-03 20:28:22,974 - twitch_bot - INFO - utils/GifHandler=>build_gif_owner_dicts:Building dictionaries for gif-owners
+2026-12-03 20:28:22,990 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:Checking known_gif.csv-file for gifs if we got them already
+2026-12-03 20:28:22,990 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/known_gifs.csv exists.
+2026-12-03 20:28:23,011 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/SO_CUTE.gif exists already.
+2026-12-03 20:28:23,275 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/GIRL_IN_CAR_DOING_ROCK_SIGNS.gif exists already.
+2026-12-03 20:28:23,357 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/BABY-YODA_WATCHU_DOIN.gif exists already.
+2026-12-03 20:28:23,400 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/FULL_HOUSE_BABY_BLOWING_KISS.gif exists already.
+2026-12-03 20:28:23,425 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MOON_CAKE_CHAOS.gif exists already.
+2026-12-03 20:28:23,522 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/SERIOUS_CONFETTI_GUY.gif exists already.
+2026-12-03 20:28:23,581 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MEANWHILE_IN_NORWAY.gif exists already.
+2026-12-03 20:28:23,734 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MOOSE_GO_SLEEP.gif exists already.
+2026-12-03 20:28:23,881 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MOOSE_AWAKE.gif exists already.
+2026-12-03 20:28:24,084 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif exists already.
+2026-12-03 20:28:24,156 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/TV_NOISE.gif exists already.
+2026-12-03 20:28:24,182 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/POLL_MOOSE_OR_LAMB.gif exists already.
+2026-12-03 20:28:24,292 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MOOSE_WAVE_HI.gif exists already.
+2026-12-03 20:28:24,301 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MOOSE_CUDDLE.gif exists already.
+2026-12-03 20:28:24,429 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/FREAKAZOID.gif exists already.
+2026-12-03 20:28:24,617 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/HAPPY_DANCE.gif exists already.
+2026-12-03 20:28:24,703 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/XCOM_MISSED_SHOTS.gif exists already.
+2026-12-03 20:28:24,905 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/RAT_DANCE.gif exists already.
+2026-12-03 20:28:24,974 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_POKEMON_BITS_DRAKE_DANCE.gif exists already.
+2026-12-03 20:28:25,206 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_FIRST_V_SIGN_FINGERS.gif exists already.
+2026-12-03 20:28:25,275 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_FIRST_STICKMAN_GOAL_FLAG_WAVE.gif exists already.
+2026-12-03 20:28:25,287 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/PRINCE_OF_PERSIA_AND_SHADOW_FALLS.gif exists already.
+2026-12-03 20:28:25,362 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/FOOTBALL_SCORING_ASTA.gif exists already.
+2026-12-03 20:28:25,496 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/CAT_GO_HOWDY_HEY.gif exists already.
+2026-12-03 20:28:25,499 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/BABY_SHARK_DODODO.gif exists already.
+2026-12-03 20:28:25,522 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_SCARY_I_SEE_YOU_BITS_EYES_BLINK_BLACK_PUPILS.gif exists already.
+2026-12-03 20:28:25,543 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_SCARY_I_SEE_YOU_BITS_EYES_ON_TV_WE_ARE_WATCHING.gif exists already.
+2026-12-03 20:28:25,637 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_SCARY_I_SEE_YOU_BITS_CAT_RUNNING_IN_A_DARK_VENT.gif exists already.
+2026-12-03 20:28:25,776 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/THE_GOLDEN_GOD.gif exists already.
+2026-12-03 20:28:26,026 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/CAPTAIN_SALUTE.gif exists already.
+2026-12-03 20:28:26,141 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/NURSE_WITH_SHOTGUN.gif exists already.
+2026-12-03 20:28:26,593 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/FINGER_PRESS_BUTTON_MUFFIN_APPEARS.gif exists already.
+2026-12-03 20:28:26,635 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/HI_HUNGRY_I_AM_DAD.gif exists already.
+2026-12-03 20:28:26,731 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MONKEY_PUPPET_DANCING.gif exists already.
+2026-12-03 20:28:27,005 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/FLEXING_OWL.gif exists already.
+2026-12-03 20:28:27,263 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/BIG_PIGEON_WITH_ARMS_FEED_SMALL_HUMANS_BREAD.gif exists already.
+2026-12-03 20:28:27,460 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/ROBIN_HAASE_TENNIS_ARCHERY_MOVEMENT_WITH_TENNIS_RACKET.gif exists already.
+2026-12-03 20:28:27,593 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/VIKING_BLOWS_HORN.gif exists already.
+2026-12-03 20:28:27,634 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/VERSTOPPEL_KNOCK.gif exists already.
+2026-12-03 20:28:27,726 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/SAKURA_PETALS_FALLING.gif exists already.
+2026-12-03 20:28:27,780 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/HERES_MOMMY.gif exists already.
+2026-12-03 20:28:27,891 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/IM_SO_EXCITED_PUPPY.gif exists already.
+2026-12-03 20:28:27,937 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/ICE_DRAGON_SNOW_STICKER.gif exists already.
+2026-12-03 20:28:27,948 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/WHITE_CAT_BLACK_CAT_CARTOON.gif exists already.
+2026-12-03 20:28:28,300 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/SKULL_ON_LETTER.gif exists already.
+2026-12-03 20:28:28,321 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_DISSAPEARING_SCARED_GIRL_STICKER.gif exists already.
+2026-12-03 20:28:28,537 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_MICHEAL_MYERS_STICKER.gif exists already.
+2026-12-03 20:28:28,670 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_THREE_CUTE_BATS_STICKER.gif exists already.
+2026-12-03 20:28:28,728 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_BLACK_CAT_HIDES_INSIDE_PUMPKIN_STICKER.gif exists already.
+2026-12-03 20:28:28,967 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_CARROT_CARVE_PUMPKIN_STICKER.gif exists already.
+2026-12-03 20:28:29,119 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_MAGICUS_FLYING_BAT_WITH_APPLE_EYES_STICKER.gif exists already.
+2026-12-03 20:28:29,139 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_MONKEY_IN_SHARK_CUSTOME.gif exists already.
+2026-12-03 20:28:29,392 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_PINK_BAT_FLYING_STICKER.gif exists already.
+2026-12-03 20:28:29,416 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_BATS_FLYING_BY_STICKER.gif exists already.
+2026-12-03 20:28:29,494 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_CREEPY_SPIDER_WALKING_RIGHT_STICKER.gif exists already.
+2026-12-03 20:28:29,545 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_CUTE_SPIDER_BOUNCING_STICKER.gif exists already.
+2026-12-03 20:28:29,622 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_NOT_CUTE_SPIDER_WITH_WEB_BOUNCING_STICKER.gif exists already.
+2026-12-03 20:28:29,685 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_CREEPY_SPIDER_WALKING_LEFT_STICKER.gif exists already.
+2026-12-03 20:28:29,714 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_HALLOWEEN_CREEPY_SPIDER_GOING_DOWNWARDS_STICKER.gif exists already.
+2026-12-03 20:28:29,764 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/WOMAN_ENTERS_DOOR_TADA.gif exists already.
+2026-12-03 20:28:29,809 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_TSTWTGIFS_MONKEY_DANCE.gif exists already.
+2026-12-03 20:28:30,046 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_TSTWTGIFS_MOOSE_CUDDLE.gif exists already.
+2026-12-03 20:28:30,096 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST_TSTWTGIFS_CONFETTI_THROWN.gif exists already.
+2026-12-03 20:28:30,154 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MOCHI_DEAL_WITH_IT.gif exists already.
+2026-12-03 20:28:30,192 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST__XMAS_2025_GIFS__SURFING_SANTA_CAT.gif exists already.
+2026-12-03 20:28:30,295 - twitch_bot - INFO - Creating a gif-list for the dicionary: XMAS_2025_GIFS
+2026-12-03 20:28:30,295 - twitch_bot - INFO - List not existing, creating it: XMAS_2025_GIFS
+2026-12-03 20:28:30,295 - twitch_bot - INFO - List: XMAS_2025_GIFS added LIST__XMAS_2025_GIFS__SURFING_SANTA_CAT
+2026-12-03 20:28:30,296 - twitch_bot - INFO - LIST: XMAS_2025_GIFS now contains: ['LIST__XMAS_2025_GIFS__SURFING_SANTA_CAT']
+2026-12-03 20:28:30,296 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST__XMAS_2025_GIFS__CATS_BEHIND_XMAS_TREE.gif exists already.
+2026-12-03 20:28:30,326 - twitch_bot - INFO - Creating a gif-list for the dicionary: XMAS_2025_GIFS
+2026-12-03 20:28:30,328 - twitch_bot - INFO - List: XMAS_2025_GIFS added LIST__XMAS_2025_GIFS__CATS_BEHIND_XMAS_TREE
+2026-12-03 20:28:30,328 - twitch_bot - INFO - LIST: XMAS_2025_GIFS now contains: ['LIST__XMAS_2025_GIFS__SURFING_SANTA_CAT', 'LIST__XMAS_2025_GIFS__CATS_BEHIND_XMAS_TREE']
+2026-12-03 20:28:30,328 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST__XMAS_2025_GIFS__PENGUIN_SANTA_ON_PHONE_RIDING_RUDOLPH_SLEIGH.gif exists already.
+2026-12-03 20:28:30,386 - twitch_bot - INFO - Creating a gif-list for the dicionary: XMAS_2025_GIFS
+2026-12-03 20:28:30,387 - twitch_bot - INFO - List: XMAS_2025_GIFS added LIST__XMAS_2025_GIFS__PENGUIN_SANTA_ON_PHONE_RIDING_RUDOLPH_SLEIGH
+2026-12-03 20:28:30,387 - twitch_bot - INFO - LIST: XMAS_2025_GIFS now contains: ['LIST__XMAS_2025_GIFS__SURFING_SANTA_CAT', 'LIST__XMAS_2025_GIFS__CATS_BEHIND_XMAS_TREE', 'LIST__XMAS_2025_GIFS__PENGUIN_SANTA_ON_PHONE_RIDING_RUDOLPH_SLEIGH']
+2026-12-03 20:28:30,387 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/LIST__XMAS_2025_GIFS__DANCING_XMAS_ORNAMENTS.gif exists already.
+2026-12-03 20:28:30,449 - twitch_bot - INFO - Creating a gif-list for the dicionary: XMAS_2025_GIFS
+2026-12-03 20:28:30,450 - twitch_bot - INFO - List: XMAS_2025_GIFS added LIST__XMAS_2025_GIFS__DANCING_XMAS_ORNAMENTS
+2026-12-03 20:28:30,450 - twitch_bot - INFO - LIST: XMAS_2025_GIFS now contains: ['LIST__XMAS_2025_GIFS__SURFING_SANTA_CAT', 'LIST__XMAS_2025_GIFS__CATS_BEHIND_XMAS_TREE', 'LIST__XMAS_2025_GIFS__PENGUIN_SANTA_ON_PHONE_RIDING_RUDOLPH_SLEIGH', 'LIST__XMAS_2025_GIFS__DANCING_XMAS_ORNAMENTS']
+2026-12-03 20:28:30,451 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MAN_JUMPING_OFF_BIKE_FLYING_INTO_CITY_BACK_TO_REALITY.gif exists already.
+2026-12-03 20:28:30,689 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/ANGRY_CAT_DRINK_COFFEE_HAPPY.gif exists already.
+2026-12-03 20:28:30,713 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/MINI_GROOT_YOU_ARE_AWESOME.gif exists already.
+2026-12-03 20:28:30,767 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/BILBO_YOU_ARE_LATE.gif exists already.
+2026-12-03 20:28:30,789 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/DOG_ON_PHONE_HELLO.gif exists already.
+2026-12-03 20:28:30,884 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/SUPERFOOD_AMERICAN_DAD.gif exists already.
+2026-12-03 20:28:30,944 - twitch_bot - INFO - utils/GifHandler=>read_known_gifs_into_dict:File:overlay_media/gifs/UWU_DANCE.gif exists already.
+2026-12-03 20:28:31,098 - twitch_bot - INFO - utils/GifHandler=>build_gif_greetings:Building special greetings
+2026-12-03 20:28:31,111 - twitch_bot - INFO - utils/GifHandler=>build_gif_greetings:Reading file overlay_media/subs_greetings.csv
+2026-12-03 20:28:31,118 - twitch_bot - INFO - utils/GifHandler=>build_gif_greetings:
+
+
+FINAL RESULT SUB GREETINGS {'coolingenwastaken': "MOCHI_DEAL_WITH_IT:   <== Dreper bot'ens muligheter til å vise gifs!?", 'nurseiplier': 'SERIOUS_CONFETTI_GUY:', 'rhastaface': 'FREAKAZOID:', 'syrinvakyrie02': 'FULL_HOUSE_BABY_BLOWING_KISS:', 'kyllingpews': 'HAPPY_DANCE:', 'thestreamteamwastaken': 'MOON_CAKE_CHAOS:', 'slavezero': 'BABY-YODA_WATCHU_DOIN:', 'gleacer': 'XCOM_MISSED_SHOTS:', 'themonkeytea': 'MONKEY_PUPPET_DANCING:', 'uvq3tsa': 'PRINCE_OF_PERSIA_AND_SHADOW_FALLS:', 'astalarin78': 'FOOTBALL_SCORING_ASTA:', 'phextheflex': 'THE_GOLDEN_GOD:TheGoldenGod.wav', 'mattking1993': 'CAPTAIN_SALUTE:', 'ectovibs': 'NURSE_WITH_SHOTGUN:', 'itsmoofin': 'FINGER_PRESS_BUTTON_MUFFIN_APPEARS:', 'dad__76': 'HI_HUNGRY_I_AM_DAD:', 'krishli': 'FLEXING_OWL:', 'raivdaiv': 'ROBIN_HAASE_TENNIS_ARCHERY_MOVEMENT_WITH_TENNIS_RACKET:', 'jarlspock': 'VIKING_BLOWS_HORN:', 'verstoppel': 'VERSTOPPEL_KNOCK:', 'sakurayayauwu': 'SAKURA_PETALS_FALLING:', 'mammaronning': 'HERES_MOMMY:', 'lowkeykevzy': 'IM_SO_EXCITED_PUPPY:', 'nordicstudio_official': 'IM_SO_EXCITED_PUPPY:', 'ladycrimson21495': 'ICE_DRAGON_SNOW_STICKER:', 'saltybooze': 'WHITE_CAT_BLACK_CAT_CARTOON:', 'eyn4r': 'SKULL_ON_LETTER:', 'corpsecreator77': 'MAN_JUMPING_OFF_BIKE_FLYING_INTO_CITY_BACK_TO_REALITY:', 'katerinokappuccino': 'ANGRY_CAT_DRINK_COFFEE_HAPPY:', 'raeasakura': 'WOMAN_ENTERS_DOOR_TADA:', 'sayanythinggg': 'MINI_GROOT_YOU_ARE_AWESOME:', 'iamash39': 'MINI_GROOT_YOU_ARE_AWESOME:', 'gandulfdablue': 'BILBO_YOU_ARE_LATE:', 'f1ct1ve': 'DOG_ON_PHONE_HELLO:', 'sistnor': 'SUPERFOOD_AMERICAN_DAD:', 'kaizokusoli': 'UWU_DANCE:', 'default': 'POLL_MOOSE_OR_LAMB:'}
+
+
+
+2026-12-03 20:28:31,119 - twitch_bot - INFO - AlbotBrain:start:Albot brain starting up!
+2026-12-03 20:28:31,119 - twitch_bot - INFO - AlbotBrain:start:Created 5 tasks
+2026-12-03 20:28:31,120 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:OAuth check complete!
+2026-12-03 20:28:31,120 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Connecting to Twitch IRC: wss://irc-ws.chat.twitch.tv:443
+2026-12-03 20:28:31,136 - twitch_bot - INFO - utils/TwitchConnection=>get_oauth_token:OAuth token loaded successfully!
+2026-12-03 20:28:31,137 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id:Getting the ClientID...
+2026-12-03 20:28:31,137 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id:File found...
+2026-12-03 20:28:31,158 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id:File opened...
+2026-12-03 20:28:31,158 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id:ClientID loaded from file. Ok!
+2026-12-03 20:28:31,174 - twitch_bot - INFO - utils/TwitchConnection=>get_oauth_token:OAuth token loaded successfully!
+2026-12-03 20:28:31,593 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id_br:Getting the ClientID_br...
+2026-12-03 20:28:31,594 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id_br:File found...
+2026-12-03 20:28:31,611 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id_br:File opened...
+2026-12-03 20:28:31,611 - twitch_bot - INFO - utils/TwitchConnection=>get_client_id_br:ClientID loaded from file. Ok!
+2026-12-03 20:28:31,612 - twitch_bot - INFO - 
+
+#################### BUILDING LISTS START #########################
+utils/UserRoleManager=>buildlists:Bygger lister over MODs, VIPs, subscribers og followers.
+2026-12-03 20:28:31,612 - twitch_bot - INFO - utils/UserRoleManager=>get_MODs_list:Contacting server for logging in
+2026-12-03 20:28:31,809 - twitch_bot - INFO - utils/UserRoleManager=>get_MODs_list:Got channel ID: 180242719 for TheStreamTeamWasTaken
+2026-12-03 20:28:31,996 - twitch_bot - INFO - utils/UserRoleManager=>get_MODs_list:Found 29 MODs.
+
+2026-12-03 20:28:31,996 - twitch_bot - INFO - utils/UserRoleManager=>get_VIPs_list:Contacting server for logging in
+2026-12-03 20:28:32,176 - twitch_bot - INFO - utils/UserRoleManager=>get_VIPs_list:Got channel ID: 180242719 for TheStreamTeamWasTaken
+2026-12-03 20:28:32,365 - twitch_bot - INFO - utils/UserRoleManager=>get_VIPs_list:Found 38 VIPs.
+
+2026-12-03 20:28:32,365 - twitch_bot - INFO - utils/UserRoleManager=>get_subscribers_list:Contacting server for logging in
+2026-12-03 20:28:32,549 - twitch_bot - INFO - utils/UserRoleManager=>get_subscribers_list:Gotten the 180242719 for TheStreamTeamWasTaken
+2026-12-03 20:28:32,994 - twitch_bot - INFO - utils/UserRoleManager=>get_subscribers_list:Found 65 subscribers.
+
+2026-12-03 20:28:32,995 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting followers for channel TheStreamTeamWasTaken
+2026-12-03 20:28:33,380 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...1
+2026-12-03 20:28:33,579 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...2
+2026-12-03 20:28:33,787 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...3
+2026-12-03 20:28:34,004 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...4
+2026-12-03 20:28:34,206 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...5
+2026-12-03 20:28:34,406 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...6
+2026-12-03 20:28:34,608 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...7
+2026-12-03 20:28:34,813 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...8
+2026-12-03 20:28:35,008 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...9
+2026-12-03 20:28:35,215 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...10
+2026-12-03 20:28:35,417 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...11
+2026-12-03 20:28:35,617 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...12
+2026-12-03 20:28:35,827 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...13
+2026-12-03 20:28:36,039 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...14
+2026-12-03 20:28:36,256 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...15
+2026-12-03 20:28:36,453 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...16
+2026-12-03 20:28:36,662 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Getting next page of followers...17
+2026-12-03 20:28:36,876 - twitch_bot - INFO - utils/UserRoleManager=>get_followers_list:Found 1720 followers.
+
+2026-12-03 20:28:36,879 - twitch_bot - INFO - utils/UserRoleManager=>buildlists:Ferdig med å bygge lister!
+#################### BUILDING LISTS END   #########################
+
+
+2026-12-03 20:28:36,880 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for coolingenwastaken
+2026-12-03 20:28:36,880 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:coolingenwastaken have the following roles:['TSTWTMEMBERS', 'MODS', 'SUBSCRIBERS', 'FOLLOWERS']
+2026-12-03 20:28:36,881 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for nurseiplier
+2026-12-03 20:28:36,881 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:nurseiplier have the following roles:['TSTWTMEMBERS', 'MODS', 'SUBSCRIBERS', 'FOLLOWERS']
+2026-12-03 20:28:36,881 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for mammaronning
+2026-12-03 20:28:36,881 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:mammaronning have the following roles:['VIPS', 'SUBSCRIBERS', 'FOLLOWERS']
+2026-12-03 20:28:36,882 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for syrinvakyrie02
+2026-12-03 20:28:36,882 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:syrinvakyrie02 have the following roles:['VIPS', 'FOLLOWERS']
+2026-12-03 20:28:36,882 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for verstoppel
+2026-12-03 20:28:36,882 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:verstoppel have the following roles:['VIPS', 'SUBSCRIBERS', 'FOLLOWERS']
+2026-12-03 20:28:36,883 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for flayrestarr
+2026-12-03 20:28:36,883 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:flayrestarr have the following roles:['FOLLOWERS']
+2026-12-03 20:28:36,883 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for VillandTV
+2026-12-03 20:28:36,883 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:VillandTV have the following roles:[]
+2026-12-03 20:28:36,884 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for PhexTheFlex
+2026-12-03 20:28:36,884 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:PhexTheFlex have the following roles:[]
+2026-12-03 20:28:36,885 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:Checking roles for Prompeten
+2026-12-03 20:28:36,885 - twitch_bot - INFO - utils/UserRoleManager=>get_all_user_roles:User:Prompeten have the following roles:[]
+2026-12-03 20:28:37,272 - twitch_bot - INFO - commands/command_runner.Command_runner=>run_commands_from_queue:Starting up the while loop..
+2026-12-03 20:28:37,272 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Starting up the while loop..
+2026-12-03 20:28:37,273 - twitch_bot - INFO - AlbotBrain:process_qt_events:Starting Qt event processing
+2026-12-03 20:28:38,059 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Joined channel: #TheStreamTeamWasTaken
+2026-12-03 20:28:38,060 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Going to send AlbotKeinstein up and running! <3, on behalf or (called_by_function)
+2026-12-03 20:28:38,060 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Going to send 33 characters.
+2026-12-03 20:28:38,060 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Received AlbotKeinstein up and running! <3 characters.
+2026-12-03 20:28:38,060 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:AlbotKeinstein sending chat message:AlbotKeinstein up and running! <3
+2026-12-03 20:28:38,061 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Added another visual command
+2026-12-03 20:28:38,061 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:Incomming params: Albot up and running!:AlbotStartup
+2026-12-03 20:28:38,061 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:params split into username:Albot up and running!-and-cmd:AlbotStartup
+2026-12-03 20:28:38,061 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Command added to queue:{'text': 'Albot up and running!', 'gif': 'MOOSE_WAVE_HI', 'sound': ''}
+2026-12-03 20:28:38,265 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Found a command to be run:{'text': 'Albot up and running!', 'gif': 'MOOSE_WAVE_HI', 'sound': ''}
+2026-12-03 20:28:38,266 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Received command to run: {'text': 'Albot up and running!', 'gif': 'MOOSE_WAVE_HI', 'sound': ''}
+2026-12-03 20:28:38,266 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:input param: cmd_dict is of type dict
+2026-12-03 20:28:38,266 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text ok: Albot up and running!
+2026-12-03 20:28:38,266 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif found: overlay_media/gifs/MOOSE_WAVE_HI.gif
+2026-12-03 20:28:38,266 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text to show: Albot up and running!
+2026-12-03 20:28:38,266 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif to show: overlay_media/gifs/MOOSE_WAVE_HI.gif
+2026-12-03 20:28:38,268 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif duration set to: 3000
+2026-12-03 20:28:38,268 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Sound to play: 
+2026-12-03 20:28:38,268 - twitch_bot - INFO - utils/OverlayBridge=>play_messageGoing to play: text:Albot up and running!, gif:overlay_media/gifs/MOOSE_WAVE_HI.gif, sound:
+2026-12-03 20:28:38,269 - twitch_bot - INFO - utils/OverlayBridge=>play_messageText sent!
+2026-12-03 20:28:38,269 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: Albot up and running!
+2026-12-03 20:28:38,304 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 24 Got 21 => '340'
+2026-12-03 20:28:38,304 - twitch_bot - INFO - utils/OverlayWindow=>Font size 24 fits text: 'Albot up and running!'
+2026-12-03 20:28:38,304 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: Albot up and running!
+2026-12-03 20:28:38,798 - twitch_bot - INFO - utils/OverlayBridge=>play_message Gif sent:overlay_media/gifs/MOOSE_WAVE_HI.gif
+2026-12-03 20:28:38,798 - twitch_bot - INFO - utils/OverlayWindow=>Showing GIF: overlay_media/gifs/MOOSE_WAVE_HI.gif
+2026-12-03 20:28:38,841 - twitch_bot - INFO - GIF background color: PySide6.QtGui.QColor()
+2026-12-03 20:28:38,853 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:tmi.twitch.tv 001 albotkeinstein :Welcome, GLHF!
+:tmi.twitch.tv 002 albotkeinstein :Your host is tmi.twitch.tv
+:tmi.twitch.tv 003 albotkeinstein :This server is rather new
+:tmi.twitch.tv 004 albotkeinstein :-
+:tmi.twitch.tv 375 albotkeinstein :-
+:tmi.twitch.tv 372 albotkeinstein :You are in a maze of twisty passages, all alike.
+:tmi.twitch.tv 376 albotkeinstein :>/
+2026-12-03 20:28:38,853 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':tmi.twitch.tv', '001', 'albotkeinstein', ':Welcome,', 'GLHF!\r\n:tmi.twitch.tv', '002', 'albotkeinstein', ':Your', 'host', 'is', 'tmi.twitch.tv\r\n:tmi.twitch.tv', '003', 'albotkeinstein', ':This', 'server', 'is', 'rather', 'new\r\n:tmi.twitch.tv', '004', 'albotkeinstein', ':-\r\n:tmi.twitch.tv', '375', 'albotkeinstein', ':-\r\n:tmi.twitch.tv', '372', 'albotkeinstein', ':You', 'are', 'in', 'a', 'maze', 'of', 'twisty', 'passages,', 'all', 'alike.\r\n:tmi.twitch.tv', '376', 'albotkeinstein', ':>\r']
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: tmi.twitch.tv
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Not a PRIVMSG-message - not for us::tmi.twitch.tv 001 albotkeinstein :Welcome, GLHF!
+:tmi.twitch.tv 002 albotkeinstein :Your host is tmi.twitch.tv
+:tmi.twitch.tv 003 albotkeinstein :This server is rather new
+:tmi.twitch.tv 004 albotkeinstein :-
+:tmi.twitch.tv 375 albotkeinstein :-
+:tmi.twitch.tv 372 albotkeinstein :You are in a maze of twisty passages, all alike.
+:tmi.twitch.tv 376 albotkeinstein :>
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:tmi.twitch.tv
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Not checking any furter when this user is typing to us (albot or twitch):tmi.twitch.tv
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:albotkeinstein!albotkeinstein@albotkeinstein.tmi.twitch.tv JOIN #thestreamteamwastaken
+:albotkeinstein.tmi.twitch.tv 353 albotkeinstein = #thestreamteamwastaken :albotkeinstein
+:albotkeinstein.tmi.twitch.tv 366 albotkeinstein #thestreamteamwastaken :End of /NAMES list/
+2026-12-03 20:28:38,855 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':albotkeinstein!albotkeinstein@albotkeinstein.tmi.twitch.tv', 'JOIN', '#thestreamteamwastaken\r\n:albotkeinstein.tmi.twitch.tv', '353', 'albotkeinstein', '=', '#thestreamteamwastaken', ':albotkeinstein\r\n:albotkeinstein.tmi.twitch.tv', '366', 'albotkeinstein', '#thestreamteamwastaken', ':End', 'of', '/NAMES', 'list\r']
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: albotkeinstein
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Not a PRIVMSG-message - not for us::albotkeinstein!albotkeinstein@albotkeinstein.tmi.twitch.tv JOIN #thestreamteamwastaken
+:albotkeinstein.tmi.twitch.tv 353 albotkeinstein = #thestreamteamwastaken :albotkeinstein
+:albotkeinstein.tmi.twitch.tv 366 albotkeinstein #thestreamteamwastaken :End of /NAMES list
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:albotkeinstein
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Not checking any furter when this user is typing to us (albot or twitch):albotkeinstein
+2026-12-03 20:28:38,856 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 20:33:20,898 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:33:20,900 - twitch_bot - INFO - Responded to PING
+2026-12-03 20:37:22,327 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:37:22,333 - twitch_bot - INFO - Responded to PING
+2026-12-03 20:41:53,474 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:41:53,478 - twitch_bot - INFO - Responded to PING
+2026-12-03 20:46:05,072 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:46:05,073 - twitch_bot - INFO - Responded to PING
+2026-12-03 20:47:58,664 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:streamelements!streamelements@streamelements.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :TheStreamTeamWasTaken is now live! Streaming Overwatch: What - what - what? Siblings playing Overwatch?  ✮ ᴗ ✮ | Albot on/
+2026-12-03 20:47:58,674 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':streamelements!streamelements@streamelements.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':TheStreamTeamWasTaken', 'is', 'now', 'live!', 'Streaming', 'Overwatch:', 'What', '-', 'what', '-', 'what?', 'Siblings', 'playing', 'Overwatch?', '', '✮', 'ᴗ', '✮', '|', 'Albot', 'on\r']
+2026-12-03 20:47:58,677 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: streamelements
+2026-12-03 20:47:58,677 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:T
+2026-12-03 20:47:58,677 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:streamelements
+2026-12-03 20:47:58,677 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 20:47:58,678 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 20:47:58,679 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:streamelements=coolingenwastaken?(False)
+2026-12-03 20:47:58,680 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /streamelements/ if they don't have default gif.
+2026-12-03 20:47:58,682 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /streamelements/
+2026-12-03 20:47:58,682 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 20:50:36,934 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:50:36,935 - twitch_bot - INFO - Responded to PING
+2026-12-03 20:55:11,476 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:55:11,480 - twitch_bot - INFO - Responded to PING
+2026-12-03 20:59:39,438 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 20:59:39,439 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:04:34,996 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:04:34,998 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:08:51,112 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:08:51,114 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:10:12,325 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :I do. Thank you. I hope you two are doing fine, too. :)/
+2026-12-03 21:10:12,330 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':I', 'do.', 'Thank', 'you.', 'I', 'hope', 'you', 'two', 'are', 'doing', 'fine,', 'too.', ':)\r']
+2026-12-03 21:10:12,331 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:10:12,332 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:I
+2026-12-03 21:10:12,332 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:10:12,334 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:10:12,334 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:10:12,334 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:10:12,334 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:10:12,335 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:10:12,335 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:11:18,492 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :10 days shift in a row?/
+2026-12-03 21:11:18,497 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':10', 'days', 'shift', 'in', 'a', 'row?\r']
+2026-12-03 21:11:18,497 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:11:18,497 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:1
+2026-12-03 21:11:18,498 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:11:18,499 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:11:18,512 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:11:18,512 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:11:18,512 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:11:18,512 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:11:18,512 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:11:38,666 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Ohhhh. Good luck with that/
+2026-12-03 21:11:38,668 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Ohhhh.', 'Good', 'luck', 'with', 'that\r']
+2026-12-03 21:11:38,669 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:11:38,670 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:O
+2026-12-03 21:11:38,670 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:11:38,671 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:11:38,672 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:11:38,672 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:11:38,674 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:11:38,674 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:11:38,674 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:12:29,826 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Lately, I have rather lazy, haha. I had two weeks of vacation. Only some gardening and preparing everything for winter./
+2026-12-03 21:12:29,827 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Lately,', 'I', 'have', 'rather', 'lazy,', 'haha.', 'I', 'had', 'two', 'weeks', 'of', 'vacation.', 'Only', 'some', 'gardening', 'and', 'preparing', 'everything', 'for', 'winter.\r']
+2026-12-03 21:12:29,828 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:12:29,828 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:L
+2026-12-03 21:12:29,828 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:12:29,828 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:12:29,828 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:12:29,829 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:12:29,829 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:12:29,829 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:12:29,829 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:13:43,322 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:13:43,323 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:16:26,073 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Trimming hedges and trees so they  don't grow too high. It is not a "giant garden" or something like that, just round about 1000 square meters, but surrounded by trees and hedges. Just keeping everything in shapy while still trying to provide a natural environment for hedgehogs and everything. :)/
+2026-12-03 21:16:26,079 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Trimming', 'hedges', 'and', 'trees', 'so', 'they', '', "don't", 'grow', 'too', 'high.', 'It', 'is', 'not', 'a', '"giant', 'garden"', 'or', 'something', 'like', 'that,', 'just', 'round', 'about', '1000', 'square', 'meters,', 'but', 'surrounded', 'by', 'trees', 'and', 'hedges.', 'Just', 'keeping', 'everything', 'in', 'shapy', 'while', 'still', 'trying', 'to', 'provide', 'a', 'natural', 'environment', 'for', 'hedgehogs', 'and', 'everything.', ':)\r']
+2026-12-03 21:16:26,081 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:16:26,081 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:T
+2026-12-03 21:16:26,082 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:16:26,083 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:16:26,087 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:16:26,089 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:16:26,091 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:16:26,091 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:16:26,092 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:18:08,117 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:18:08,121 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:18:15,183 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :helloo/
+2026-12-03 21:18:15,186 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':helloo\r']
+2026-12-03 21:18:15,191 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: kyllingpews
+2026-12-03 21:18:15,201 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:h
+2026-12-03 21:18:15,201 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:kyllingpews
+2026-12-03 21:18:15,202 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:18:15,202 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:18:15,202 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:kyllingpews=coolingenwastaken?(False)
+2026-12-03 21:18:15,202 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /kyllingpews/ if they don't have default gif.
+2026-12-03 21:18:15,204 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Added another visual command
+2026-12-03 21:18:15,206 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:Incomming params: kyllingpews:GREETINGS
+2026-12-03 21:18:15,207 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:params split into username:kyllingpews-and-cmd:GREETINGS
+2026-12-03 21:18:15,207 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command!
+2026-12-03 21:18:15,207 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command! For kyllingpews we got HAPPY_DANCE:
+2026-12-03 21:18:15,208 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command!
+2026-12-03 21:18:15,208 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Command added to queue:{'text': 'How are you, kyllingpews?', 'gif': 'HAPPY_DANCE', 'sound': ''}
+2026-12-03 21:18:15,209 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /kyllingpews/
+2026-12-03 21:18:15,209 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:18:15,558 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Found a command to be run:{'text': 'How are you, kyllingpews?', 'gif': 'HAPPY_DANCE', 'sound': ''}
+2026-12-03 21:18:15,561 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Received command to run: {'text': 'How are you, kyllingpews?', 'gif': 'HAPPY_DANCE', 'sound': ''}
+2026-12-03 21:18:15,562 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:input param: cmd_dict is of type dict
+2026-12-03 21:18:15,563 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text ok: How are you, kyllingpews?
+2026-12-03 21:18:15,565 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif found: overlay_media/gifs/HAPPY_DANCE.gif
+2026-12-03 21:18:15,565 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text to show: How are you, kyllingpews?
+2026-12-03 21:18:15,565 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif to show: overlay_media/gifs/HAPPY_DANCE.gif
+2026-12-03 21:18:15,566 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif duration set to: 3000
+2026-12-03 21:18:15,568 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Sound to play: 
+2026-12-03 21:18:15,571 - twitch_bot - INFO - utils/OverlayBridge=>play_messageGoing to play: text:How are you, kyllingpews?, gif:overlay_media/gifs/HAPPY_DANCE.gif, sound:
+2026-12-03 21:18:15,654 - twitch_bot - INFO - utils/OverlayBridge=>play_messageText sent!
+2026-12-03 21:18:15,662 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: How are you, kyllingpews?
+2026-12-03 21:18:15,772 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 24 Got 25 => '414'
+2026-12-03 21:18:15,773 - twitch_bot - INFO - utils/OverlayWindow=>Font size 24 fits text: 'How are you, kyllingpews?'
+2026-12-03 21:18:15,778 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: How are you, kyllingpews?
+2026-12-03 21:18:15,872 - twitch_bot - INFO - utils/OverlayBridge=>play_message Gif sent:overlay_media/gifs/HAPPY_DANCE.gif
+2026-12-03 21:18:15,874 - twitch_bot - INFO - utils/OverlayWindow=>Showing GIF: overlay_media/gifs/HAPPY_DANCE.gif
+2026-12-03 21:18:15,904 - twitch_bot - INFO - GIF background color: PySide6.QtGui.QColor()
+2026-12-03 21:20:22,944 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :A mod should be subbed ;)/
+2026-12-03 21:20:22,956 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':A', 'mod', 'should', 'be', 'subbed', ';)\r']
+2026-12-03 21:20:22,957 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:20:22,960 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:A
+2026-12-03 21:20:22,960 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:20:22,961 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:20:22,961 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:20:22,961 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:20:22,961 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:20:22,962 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:20:22,962 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:20:51,598 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :thank you for the gifted sub ^^/
+2026-12-03 21:20:51,601 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':thank', 'you', 'for', 'the', 'gifted', 'sub', '^^\r']
+2026-12-03 21:20:51,602 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: kyllingpews
+2026-12-03 21:20:51,602 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:t
+2026-12-03 21:20:51,602 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:kyllingpews
+2026-12-03 21:20:51,603 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:20:51,603 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:20:51,604 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:kyllingpews=coolingenwastaken?(False)
+2026-12-03 21:20:51,604 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /kyllingpews/ if they don't have default gif.
+2026-12-03 21:20:51,604 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /kyllingpews/
+2026-12-03 21:20:51,604 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:21:01,060 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :@kyllingpews You are welcome :)/
+2026-12-03 21:21:01,061 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':@kyllingpews', 'You', 'are', 'welcome', ':)\r']
+2026-12-03 21:21:01,061 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:21:01,062 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:@
+2026-12-03 21:21:01,062 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:21:01,063 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:21:01,063 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:21:01,064 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:21:01,064 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:21:01,064 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:21:01,065 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:21:10,210 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :it feels a bit odd to pay to sub to my own channel :D/
+2026-12-03 21:21:10,211 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':it', 'feels', 'a', 'bit', 'odd', 'to', 'pay', 'to', 'sub', 'to', 'my', 'own', 'channel', ':D\r']
+2026-12-03 21:21:10,211 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: kyllingpews
+2026-12-03 21:21:10,213 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:i
+2026-12-03 21:21:10,213 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:kyllingpews
+2026-12-03 21:21:10,214 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:21:10,214 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:21:10,214 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:kyllingpews=coolingenwastaken?(False)
+2026-12-03 21:21:10,214 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /kyllingpews/ if they don't have default gif.
+2026-12-03 21:21:10,214 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /kyllingpews/
+2026-12-03 21:21:10,214 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:21:12,592 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :I did/
+2026-12-03 21:21:12,594 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':kyllingpews!kyllingpews@kyllingpews.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':I', 'did\r']
+2026-12-03 21:21:12,594 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: kyllingpews
+2026-12-03 21:21:12,595 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:I
+2026-12-03 21:21:12,595 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:kyllingpews
+2026-12-03 21:21:12,596 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:21:12,596 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:21:12,596 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:kyllingpews=coolingenwastaken?(False)
+2026-12-03 21:21:12,596 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /kyllingpews/ if they don't have default gif.
+2026-12-03 21:21:12,596 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /kyllingpews/
+2026-12-03 21:21:12,597 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:21:23,522 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :oh LUL/
+2026-12-03 21:21:23,522 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':oh', 'LUL\r']
+2026-12-03 21:21:23,522 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:21:23,522 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:o
+2026-12-03 21:21:23,522 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:21:23,523 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:21:23,523 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:21:23,523 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:21:23,524 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:21:23,524 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:21:23,524 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:22:24,795 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:22:24,795 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:24:52,364 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Gravity wins thatviKek/
+2026-12-03 21:24:52,367 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Gravity', 'wins', 'thatviKek\r']
+2026-12-03 21:24:52,368 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:24:52,368 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:G
+2026-12-03 21:24:52,368 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:24:52,369 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:24:52,370 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:24:52,370 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:24:52,370 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:24:52,371 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:24:52,371 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:27:04,307 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:27:04,310 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:31:48,388 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:31:48,388 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:36:34,009 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:36:34,010 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:41:33,517 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:41:33,517 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:46:12,399 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:46:12,400 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:50:41,845 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:50:41,847 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:55:26,955 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 21:55:26,956 - twitch_bot - INFO - Responded to PING
+2026-12-03 21:55:56,682 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :I like some of the German one-liners in there LUL/
+2026-12-03 21:55:56,682 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':I', 'like', 'some', 'of', 'the', 'German', 'one-liners', 'in', 'there', 'LUL\r']
+2026-12-03 21:55:56,684 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:55:56,685 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:I
+2026-12-03 21:55:56,686 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:55:56,688 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:55:56,688 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:55:56,688 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:55:56,689 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:55:56,689 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:55:56,690 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 21:56:01,428 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :"Helden sterben nicht"/
+2026-12-03 21:56:01,429 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':"Helden', 'sterben', 'nicht"\r']
+2026-12-03 21:56:01,429 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 21:56:01,429 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:"
+2026-12-03 21:56:01,429 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 21:56:01,430 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 21:56:01,430 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 21:56:01,430 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 21:56:01,430 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 21:56:01,431 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 21:56:01,431 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:00:01,523 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 22:00:01,523 - twitch_bot - INFO - Responded to PING
+2026-12-03 22:00:04,975 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Ok, I'll have to call it a day. Good night you two :)/
+2026-12-03 22:00:04,976 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':the_frozen666!the_frozen666@the_frozen666.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Ok,', "I'll", 'have', 'to', 'call', 'it', 'a', 'day.', 'Good', 'night', 'you', 'two', ':)\r']
+2026-12-03 22:00:04,976 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: the_frozen666
+2026-12-03 22:00:04,976 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:O
+2026-12-03 22:00:04,976 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:the_frozen666
+2026-12-03 22:00:04,977 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:00:04,977 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:00:04,977 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:the_frozen666=coolingenwastaken?(False)
+2026-12-03 22:00:04,977 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /the_frozen666/ if they don't have default gif.
+2026-12-03 22:00:04,977 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /the_frozen666/
+2026-12-03 22:00:04,978 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:04:55,442 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 22:04:55,443 - twitch_bot - INFO - Responded to PING
+2026-12-03 22:05:33,198 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:verstoppel!verstoppel@verstoppel.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :FIRE IN THE HOLE/
+2026-12-03 22:05:33,201 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':verstoppel!verstoppel@verstoppel.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':FIRE', 'IN', 'THE', 'HOLE\r']
+2026-12-03 22:05:33,204 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: verstoppel
+2026-12-03 22:05:33,204 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:F
+2026-12-03 22:05:33,204 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:verstoppel
+2026-12-03 22:05:33,204 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:05:33,206 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:05:33,206 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:verstoppel=coolingenwastaken?(False)
+2026-12-03 22:05:33,206 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /verstoppel/ if they don't have default gif.
+2026-12-03 22:05:33,207 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Added another visual command
+2026-12-03 22:05:33,207 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:Incomming params: verstoppel:GREETINGS
+2026-12-03 22:05:33,208 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:params split into username:verstoppel-and-cmd:GREETINGS
+2026-12-03 22:05:33,208 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command!
+2026-12-03 22:05:33,209 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command! For verstoppel we got VERSTOPPEL_KNOCK:
+2026-12-03 22:05:33,210 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command!
+2026-12-03 22:05:33,210 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Command added to queue:{'text': 'How are you, verstoppel?', 'gif': 'VERSTOPPEL_KNOCK', 'sound': ''}
+2026-12-03 22:05:33,210 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /verstoppel/
+2026-12-03 22:05:33,788 - twitch_bot - INFO - utils/UserRoleManager=>get_streamer_last_game:Found game for verstoppel: iRacing
+2026-12-03 22:05:33,816 - twitch_bot - ERROR - commands/command_handler.Command_central=>create_custom_shoutout:Failed to send enhanced shoutout: 'Command_central' object has no attribute 'shout_out_queue'
+2026-12-03 22:05:33,817 - twitch_bot - INFO - commands/command_runner.Command_runner=>set_in_queue_normal_priority:Added a normal priority command
+2026-12-03 22:05:33,819 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Added another visual command
+2026-12-03 22:05:33,823 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:Incomming params: verstoppel:Thank you
+2026-12-03 22:05:33,823 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:params split into username:verstoppel-and-cmd:Thank you
+2026-12-03 22:05:33,823 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Command added to queue:{'text': 'Thank you, verstoppel! <3', 'gif': 'THANK_YOU_FOR_SUPPORT', 'sound': ''}
+2026-12-03 22:05:33,824 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:05:33,824 - twitch_bot - INFO - commands/command_runner.Command_runner=>run_commands_from_queue:Found a command to be run!
+2026-12-03 22:05:33,827 - twitch_bot - INFO - commands/command_handler.Command_central=>run_command:Run command:SO
+2026-12-03 22:05:33,828 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Going to send Check out verstoppel at https://twitch.tv/verstoppel - they were last playing iRacing!, on behalf or (called_by_function)
+2026-12-03 22:05:33,828 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Going to send 86 characters.
+2026-12-03 22:05:33,830 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Received Check out verstoppel at https://twitch.tv/verstoppel - they were last playing iRacing! characters.
+2026-12-03 22:05:33,830 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:AlbotKeinstein sending chat message:Check out verstoppel at https://twitch.tv/verstoppel - they were last playing iRacing!
+2026-12-03 22:05:33,830 - twitch_bot - INFO - commands/command_runner.Command_runner=>run_commands_from_queue:Activating 60 seconds of SO-cooldown
+2026-12-03 22:05:33,831 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Found a command to be run:{'text': 'How are you, verstoppel?', 'gif': 'VERSTOPPEL_KNOCK', 'sound': ''}
+2026-12-03 22:05:33,831 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Received command to run: {'text': 'How are you, verstoppel?', 'gif': 'VERSTOPPEL_KNOCK', 'sound': ''}
+2026-12-03 22:05:33,831 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:input param: cmd_dict is of type dict
+2026-12-03 22:05:33,832 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text ok: How are you, verstoppel?
+2026-12-03 22:05:33,832 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif found: overlay_media/gifs/VERSTOPPEL_KNOCK.gif
+2026-12-03 22:05:33,832 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text to show: How are you, verstoppel?
+2026-12-03 22:05:33,833 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif to show: overlay_media/gifs/VERSTOPPEL_KNOCK.gif
+2026-12-03 22:05:33,834 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif duration set to: 3000
+2026-12-03 22:05:33,834 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Sound to play: 
+2026-12-03 22:05:33,836 - twitch_bot - INFO - utils/OverlayBridge=>play_messageGoing to play: text:How are you, verstoppel?, gif:overlay_media/gifs/VERSTOPPEL_KNOCK.gif, sound:
+2026-12-03 22:05:33,837 - twitch_bot - INFO - utils/OverlayBridge=>play_messageText sent!
+2026-12-03 22:05:33,837 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: How are you, verstoppel?
+2026-12-03 22:05:33,839 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 24 Got 24 => '394'
+2026-12-03 22:05:33,841 - twitch_bot - INFO - utils/OverlayWindow=>Font size 24 fits text: 'How are you, verstoppel?'
+2026-12-03 22:05:33,842 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: How are you, verstoppel?
+2026-12-03 22:05:33,846 - twitch_bot - INFO - utils/OverlayBridge=>play_message Gif sent:overlay_media/gifs/VERSTOPPEL_KNOCK.gif
+2026-12-03 22:05:33,846 - twitch_bot - INFO - utils/OverlayWindow=>Showing GIF: overlay_media/gifs/VERSTOPPEL_KNOCK.gif
+2026-12-03 22:05:33,849 - twitch_bot - INFO - GIF background color: PySide6.QtGui.QColor()
+2026-12-03 22:05:36,852 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Found a command to be run:{'text': 'Thank you, verstoppel! <3', 'gif': 'THANK_YOU_FOR_SUPPORT', 'sound': ''}
+2026-12-03 22:05:36,852 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Received command to run: {'text': 'Thank you, verstoppel! <3', 'gif': 'THANK_YOU_FOR_SUPPORT', 'sound': ''}
+2026-12-03 22:05:36,852 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:input param: cmd_dict is of type dict
+2026-12-03 22:05:36,853 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text ok: Thank you, verstoppel! <3
+2026-12-03 22:05:36,854 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif found: overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:05:36,854 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text to show: Thank you, verstoppel! <3
+2026-12-03 22:05:36,854 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif to show: overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:05:36,856 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif duration set to: 3000
+2026-12-03 22:05:36,856 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Sound to play: 
+2026-12-03 22:05:36,856 - twitch_bot - INFO - utils/OverlayBridge=>play_messageGoing to play: text:Thank you, verstoppel! <3, gif:overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif, sound:
+2026-12-03 22:05:36,856 - twitch_bot - INFO - utils/OverlayBridge=>play_messageText sent!
+2026-12-03 22:05:36,856 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: Thank you, verstoppel! <3
+2026-12-03 22:05:36,857 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 24 Got 25 => '401'
+2026-12-03 22:05:36,858 - twitch_bot - INFO - utils/OverlayWindow=>Font size 24 fits text: 'Thank you, verstoppel! <3'
+2026-12-03 22:05:36,858 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: Thank you, verstoppel! <3
+2026-12-03 22:05:36,860 - twitch_bot - INFO - utils/OverlayBridge=>play_message Gif sent:overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:05:36,860 - twitch_bot - INFO - utils/OverlayWindow=>Showing GIF: overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:05:36,863 - twitch_bot - INFO - GIF background color: PySide6.QtGui.QColor()
+2026-12-03 22:05:59,670 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:verstoppel!verstoppel@verstoppel.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :JUNKRAT ... that isnt me/
+2026-12-03 22:05:59,671 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':verstoppel!verstoppel@verstoppel.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':JUNKRAT', '...', 'that', 'isnt', 'me\r']
+2026-12-03 22:05:59,671 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: verstoppel
+2026-12-03 22:05:59,672 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:J
+2026-12-03 22:05:59,672 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:verstoppel
+2026-12-03 22:05:59,672 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:05:59,672 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:05:59,672 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:verstoppel=coolingenwastaken?(False)
+2026-12-03 22:05:59,673 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /verstoppel/ if they don't have default gif.
+2026-12-03 22:05:59,673 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /verstoppel/
+2026-12-03 22:05:59,673 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:06:14,710 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:verstoppel!verstoppel@verstoppel.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :i did about 5hrs of racing today .. i am a bit shot sorry/
+2026-12-03 22:06:14,711 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':verstoppel!verstoppel@verstoppel.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':i', 'did', 'about', '5hrs', 'of', 'racing', 'today', '..', 'i', 'am', 'a', 'bit', 'shot', 'sorry\r']
+2026-12-03 22:06:14,713 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: verstoppel
+2026-12-03 22:06:14,714 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:i
+2026-12-03 22:06:14,717 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:verstoppel
+2026-12-03 22:06:14,717 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:06:14,717 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:06:14,717 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:verstoppel=coolingenwastaken?(False)
+2026-12-03 22:06:14,717 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /verstoppel/ if they don't have default gif.
+2026-12-03 22:06:14,719 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /verstoppel/
+2026-12-03 22:06:14,720 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:09:24,545 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 22:09:24,547 - twitch_bot - INFO - Responded to PING
+2026-12-03 22:13:47,255 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 22:13:47,256 - twitch_bot - INFO - Responded to PING
+2026-12-03 22:14:42,453 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Hi, I'm a switch player gremlin (Mouse)/
+2026-12-03 22:14:42,454 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Hi,', "I'm", 'a', 'switch', 'player', 'gremlin', '(Mouse)\r']
+2026-12-03 22:14:42,454 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:14:42,455 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:H
+2026-12-03 22:14:42,455 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:14:42,455 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:14:42,456 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:14:42,456 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:14:42,456 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:14:42,456 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:14:42,456 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:16:44,667 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Mouse is the way to pronounce my name, not my controller scheme/
+2026-12-03 22:16:44,668 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Mouse', 'is', 'the', 'way', 'to', 'pronounce', 'my', 'name,', 'not', 'my', 'controller', 'scheme\r']
+2026-12-03 22:16:44,668 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:16:44,668 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:M
+2026-12-03 22:16:44,669 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:16:44,669 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:16:44,669 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:16:44,669 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:16:44,670 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:16:44,670 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:16:44,670 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:17:00,024 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :I use the joy con 2 controllers in the groups/
+2026-12-03 22:17:00,025 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':I', 'use', 'the', 'joy', 'con', '2', 'controllers', 'in', 'the', 'groups\r']
+2026-12-03 22:17:00,025 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:17:00,025 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:I
+2026-12-03 22:17:00,027 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:17:00,027 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:17:00,028 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:17:00,028 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:17:00,029 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:17:00,029 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:17:00,029 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:17:16,735 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:asta_78!asta_78@asta_78.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Anyone missed me/
+2026-12-03 22:17:16,736 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':asta_78!asta_78@asta_78.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Anyone', 'missed', 'me\r']
+2026-12-03 22:17:16,736 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: asta_78
+2026-12-03 22:17:16,737 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:A
+2026-12-03 22:17:16,739 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:asta_78
+2026-12-03 22:17:16,740 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:17:16,740 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:17:16,741 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:asta_78=coolingenwastaken?(False)
+2026-12-03 22:17:16,741 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /asta_78/ if they don't have default gif.
+2026-12-03 22:17:16,742 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /asta_78/
+2026-12-03 22:17:16,742 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:17:51,448 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Got into overwatch in early September and find it refreshing to play as casual/
+2026-12-03 22:17:51,448 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Got', 'into', 'overwatch', 'in', 'early', 'September', 'and', 'find', 'it', 'refreshing', 'to', 'play', 'as', 'casual\r']
+2026-12-03 22:17:51,448 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:17:51,448 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:G
+2026-12-03 22:17:51,450 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:17:51,450 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:17:51,451 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:17:51,451 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:17:51,451 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:17:51,452 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:17:51,452 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:18:15,451 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:asta_78!asta_78@asta_78.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :lol i left twitch completely 6 months ago because i was in a really bad place/
+2026-12-03 22:18:15,456 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':asta_78!asta_78@asta_78.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':lol', 'i', 'left', 'twitch', 'completely', '6', 'months', 'ago', 'because', 'i', 'was', 'in', 'a', 'really', 'bad', 'place\r']
+2026-12-03 22:18:15,457 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: asta_78
+2026-12-03 22:18:15,460 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:l
+2026-12-03 22:18:15,461 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:asta_78
+2026-12-03 22:18:15,461 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:18:15,461 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:18:15,462 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:asta_78=coolingenwastaken?(False)
+2026-12-03 22:18:15,462 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /asta_78/ if they don't have default gif.
+2026-12-03 22:18:15,462 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /asta_78/
+2026-12-03 22:18:15,462 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:18:24,728 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Not sure if I have done, the drops correctly/
+2026-12-03 22:18:24,728 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Not', 'sure', 'if', 'I', 'have', 'done,', 'the', 'drops', 'correctly\r']
+2026-12-03 22:18:24,728 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:18:24,728 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:N
+2026-12-03 22:18:24,728 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:18:24,728 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:18:24,729 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:18:24,730 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:18:24,730 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:18:24,732 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:18:24,732 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:18:38,376 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 22:18:38,376 - twitch_bot - INFO - Responded to PING
+2026-12-03 22:19:31,825 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Groups was meant to be grips, as in what you slide the joy cons into to make a controller feeling/
+2026-12-03 22:19:31,826 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Groups', 'was', 'meant', 'to', 'be', 'grips,', 'as', 'in', 'what', 'you', 'slide', 'the', 'joy', 'cons', 'into', 'to', 'make', 'a', 'controller', 'feeling\r']
+2026-12-03 22:19:31,827 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:19:31,827 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:G
+2026-12-03 22:19:31,827 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:19:31,827 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:19:31,827 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:19:31,828 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:19:31,828 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:19:31,829 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:19:31,829 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:19:36,989 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:asta_78!asta_78@asta_78.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :i have been  hospitalized for 4 month in a psychward/
+2026-12-03 22:19:36,993 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':asta_78!asta_78@asta_78.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':i', 'have', 'been', '', 'hospitalized', 'for', '4', 'month', 'in', 'a', 'psychward\r']
+2026-12-03 22:19:36,993 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: asta_78
+2026-12-03 22:19:36,993 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:i
+2026-12-03 22:19:36,994 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:asta_78
+2026-12-03 22:19:36,994 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:19:36,994 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:19:36,994 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:asta_78=coolingenwastaken?(False)
+2026-12-03 22:19:36,995 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /asta_78/ if they don't have default gif.
+2026-12-03 22:19:36,995 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /asta_78/
+2026-12-03 22:19:36,995 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:19:52,151 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Oh/
+2026-12-03 22:19:52,151 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Oh\r']
+2026-12-03 22:19:52,151 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:19:52,152 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:O
+2026-12-03 22:19:52,152 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:19:52,153 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:19:52,153 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:19:52,153 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:19:52,153 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:19:52,154 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:19:52,154 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:20:17,501 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:asta_78!asta_78@asta_78.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :yeah i am not better but i can cope better when i get triggerd/
+2026-12-03 22:20:17,502 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':asta_78!asta_78@asta_78.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':yeah', 'i', 'am', 'not', 'better', 'but', 'i', 'can', 'cope', 'better', 'when', 'i', 'get', 'triggerd\r']
+2026-12-03 22:20:17,502 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: asta_78
+2026-12-03 22:20:17,503 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:y
+2026-12-03 22:20:17,503 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:asta_78
+2026-12-03 22:20:17,503 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:20:17,504 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:20:17,504 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:asta_78=coolingenwastaken?(False)
+2026-12-03 22:20:17,507 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /asta_78/ if they don't have default gif.
+2026-12-03 22:20:17,507 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /asta_78/
+2026-12-03 22:20:17,508 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:23:12,494 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/PING :tmi.twitch.tv/
+2026-12-03 22:23:12,495 - twitch_bot - INFO - Responded to PING
+2026-12-03 22:23:27,925 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Something that was a culture shock was logging in and getting competitive league announcements as well as twitch linking and a prize pot that you could donate to/
+2026-12-03 22:23:27,926 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Something', 'that', 'was', 'a', 'culture', 'shock', 'was', 'logging', 'in', 'and', 'getting', 'competitive', 'league', 'announcements', 'as', 'well', 'as', 'twitch', 'linking', 'and', 'a', 'prize', 'pot', 'that', 'you', 'could', 'donate', 'to\r']
+2026-12-03 22:23:27,927 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:23:27,927 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:S
+2026-12-03 22:23:27,927 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:23:27,927 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:23:27,927 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:23:27,929 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:23:27,929 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:23:27,929 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:23:27,930 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:23:59,931 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :As I come from a different shooter community that is far more niche over here/
+2026-12-03 22:23:59,932 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':As', 'I', 'come', 'from', 'a', 'different', 'shooter', 'community', 'that', 'is', 'far', 'more', 'niche', 'over', 'here\r']
+2026-12-03 22:23:59,932 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:23:59,932 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:A
+2026-12-03 22:23:59,932 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:23:59,933 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:23:59,933 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:23:59,933 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:23:59,933 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:23:59,934 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:23:59,934 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:24:42,067 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Cheer1 boop/
+2026-12-03 22:24:42,068 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Cheer1', 'boop\r']
+2026-12-03 22:24:42,069 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:24:42,069 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:C
+2026-12-03 22:24:42,069 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:24:42,069 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:24:42,069 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:24:42,070 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:24:42,070 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:24:42,070 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:24:42,071 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:25:12,246 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :No, if you brought the package of the skins. The money from that would be added/
+2026-12-03 22:25:12,248 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':No,', 'if', 'you', 'brought', 'the', 'package', 'of', 'the', 'skins.', 'The', 'money', 'from', 'that', 'would', 'be', 'added\r']
+2026-12-03 22:25:12,248 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:25:12,248 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:N
+2026-12-03 22:25:12,248 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:25:12,249 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:25:12,249 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:25:12,249 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:25:12,249 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:25:12,250 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:25:12,250 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:25:35,493 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:sery_bot!sery_bot@sery_bot.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :Have a great rest of your day! seryboLove Don't forget to stay hydrated and take care of yourself! seryboDance/
+2026-12-03 22:25:35,501 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':sery_bot!sery_bot@sery_bot.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':Have', 'a', 'great', 'rest', 'of', 'your', 'day!', 'seryboLove', "Don't", 'forget', 'to', 'stay', 'hydrated', 'and', 'take', 'care', 'of', 'yourself!', 'seryboDance\r']
+2026-12-03 22:25:35,510 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: sery_bot
+2026-12-03 22:25:35,510 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:H
+2026-12-03 22:25:35,511 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:sery_bot
+2026-12-03 22:25:35,511 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:25:35,512 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:25:35,512 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:sery_bot=coolingenwastaken?(False)
+2026-12-03 22:25:35,512 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /sery_bot/ if they don't have default gif.
+2026-12-03 22:25:35,512 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /sery_bot/
+2026-12-03 22:25:35,512 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:25:37,095 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :At least that's what I saw/
+2026-12-03 22:25:37,107 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':At', 'least', "that's", 'what', 'I', 'saw\r']
+2026-12-03 22:25:37,108 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:25:37,108 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:A
+2026-12-03 22:25:37,108 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:25:37,108 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:25:37,108 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:25:37,108 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:25:37,135 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:25:37,135 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:25:37,135 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:25:53,196 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:thestreamteamwastaken!thestreamteamwastaken@thestreamteamwastaken.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :thestr88Moose TSTWT RAID!/
+2026-12-03 22:25:53,202 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':thestreamteamwastaken!thestreamteamwastaken@thestreamteamwastaken.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':thestr88Moose', 'TSTWT', 'RAID!\r']
+2026-12-03 22:25:53,222 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: thestreamteamwastaken
+2026-12-03 22:25:53,232 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:t
+2026-12-03 22:25:53,232 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:thestreamteamwastaken
+2026-12-03 22:25:53,232 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:25:53,239 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:25:53,239 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:thestreamteamwastaken=coolingenwastaken?(False)
+2026-12-03 22:25:53,240 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /thestreamteamwastaken/ if they don't have default gif.
+2026-12-03 22:25:53,244 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Added another visual command
+2026-12-03 22:25:53,244 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:Incomming params: thestreamteamwastaken:GREETINGS
+2026-12-03 22:25:53,246 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:params split into username:thestreamteamwastaken-and-cmd:GREETINGS
+2026-12-03 22:25:53,246 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command!
+2026-12-03 22:25:53,246 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command! For thestreamteamwastaken we got MOON_CAKE_CHAOS:
+2026-12-03 22:25:53,246 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:It's a greetings command!
+2026-12-03 22:25:53,247 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Command added to queue:{'text': 'How are you, thestreamteamwastaken?', 'gif': 'MOON_CAKE_CHAOS', 'sound': ''}
+2026-12-03 22:25:53,247 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /thestreamteamwastaken/
+2026-12-03 22:25:53,248 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Added another visual command
+2026-12-03 22:25:53,254 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:Incomming params: thestreamteamwastaken:Thank you
+2026-12-03 22:25:53,256 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>build_command:params split into username:thestreamteamwastaken-and-cmd:Thank you
+2026-12-03 22:25:53,256 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>set_in_queue:Command added to queue:{'text': 'Thank you, thestreamteamwastaken! <3', 'gif': 'THANK_YOU_FOR_SUPPORT', 'sound': ''}
+2026-12-03 22:25:53,256 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:25:53,379 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Found a command to be run:{'text': 'How are you, thestreamteamwastaken?', 'gif': 'MOON_CAKE_CHAOS', 'sound': ''}
+2026-12-03 22:25:53,397 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Received command to run: {'text': 'How are you, thestreamteamwastaken?', 'gif': 'MOON_CAKE_CHAOS', 'sound': ''}
+2026-12-03 22:25:53,408 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:input param: cmd_dict is of type dict
+2026-12-03 22:25:53,409 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text ok: How are you, thestreamteamwastaken?
+2026-12-03 22:25:53,414 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif found: overlay_media/gifs/MOON_CAKE_CHAOS.gif
+2026-12-03 22:25:53,416 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text to show: How are you, thestreamteamwastaken?
+2026-12-03 22:25:53,427 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif to show: overlay_media/gifs/MOON_CAKE_CHAOS.gif
+2026-12-03 22:25:53,440 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif duration set to: 3000
+2026-12-03 22:25:53,446 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Sound to play: 
+2026-12-03 22:25:53,451 - twitch_bot - INFO - utils/OverlayBridge=>play_messageGoing to play: text:How are you, thestreamteamwastaken?, gif:overlay_media/gifs/MOON_CAKE_CHAOS.gif, sound:
+2026-12-03 22:25:53,464 - twitch_bot - INFO - utils/OverlayBridge=>play_messageText sent!
+2026-12-03 22:25:53,471 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: How are you, thestreamteamwastaken?
+2026-12-03 22:25:53,481 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 24 Got 35 => '606'
+2026-12-03 22:25:53,512 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 23 Got 35 => '580'
+2026-12-03 22:25:53,568 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 22 Got 35 => '545'
+2026-12-03 22:25:53,599 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 21 Got 35 => '531'
+2026-12-03 22:25:53,612 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 20 Got 35 => '513'
+2026-12-03 22:25:53,631 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 19 Got 35 => '467'
+2026-12-03 22:25:53,638 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 18 Got 35 => '447'
+2026-12-03 22:25:53,646 - twitch_bot - INFO - utils/OverlayWindow=>Text too long even for size 18, will truncate: 'How are you, thestreamteamwastaken?' to 'How are you, thestreamteamwa...'
+2026-12-03 22:25:53,646 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: How are you, thestreamteamwa...
+2026-12-03 22:25:53,652 - twitch_bot - INFO - utils/OverlayBridge=>play_message Gif sent:overlay_media/gifs/MOON_CAKE_CHAOS.gif
+2026-12-03 22:25:53,658 - twitch_bot - INFO - utils/OverlayWindow=>Showing GIF: overlay_media/gifs/MOON_CAKE_CHAOS.gif
+2026-12-03 22:25:53,664 - twitch_bot - INFO - GIF background color: PySide6.QtGui.QColor()
+2026-12-03 22:25:56,724 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_commands_from_queue:Found a command to be run:{'text': 'Thank you, thestreamteamwastaken! <3', 'gif': 'THANK_YOU_FOR_SUPPORT', 'sound': ''}
+2026-12-03 22:25:56,737 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Received command to run: {'text': 'Thank you, thestreamteamwastaken! <3', 'gif': 'THANK_YOU_FOR_SUPPORT', 'sound': ''}
+2026-12-03 22:25:56,757 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:input param: cmd_dict is of type dict
+2026-12-03 22:25:56,759 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text ok: Thank you, thestreamteamwastaken! <3
+2026-12-03 22:25:56,760 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif found: overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:25:56,765 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Text to show: Thank you, thestreamteamwastaken! <3
+2026-12-03 22:25:56,767 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif to show: overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:25:56,772 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Gif duration set to: 3000
+2026-12-03 22:25:56,772 - twitch_bot - INFO - utils/overlay_runner.Overlay_runner=>run_visual_command:Sound to play: 
+2026-12-03 22:25:56,773 - twitch_bot - INFO - utils/OverlayBridge=>play_messageGoing to play: text:Thank you, thestreamteamwastaken! <3, gif:overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif, sound:
+2026-12-03 22:25:56,787 - twitch_bot - INFO - utils/OverlayBridge=>play_messageText sent!
+2026-12-03 22:25:56,798 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: Thank you, thestreamteamwastaken! <3
+2026-12-03 22:25:56,807 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 24 Got 36 => '613'
+2026-12-03 22:25:56,807 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 23 Got 36 => '586'
+2026-12-03 22:25:56,809 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 22 Got 36 => '550'
+2026-12-03 22:25:56,814 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 21 Got 36 => '536'
+2026-12-03 22:25:56,816 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 20 Got 36 => '517'
+2026-12-03 22:25:56,821 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 19 Got 36 => '472'
+2026-12-03 22:25:56,823 - twitch_bot - INFO - utils/OverlayWindow=>Available-width:440. Font size tried 18 Got 36 => '452'
+2026-12-03 22:25:56,826 - twitch_bot - INFO - utils/OverlayWindow=>Text too long even for size 18, will truncate: 'Thank you, thestreamteamwastaken! <3' to 'Thank you, thestreamteamwast...'
+2026-12-03 22:25:56,838 - twitch_bot - INFO - utils/OverlayWindow=>Showing message: Thank you, thestreamteamwast...
+2026-12-03 22:25:56,843 - twitch_bot - INFO - utils/OverlayBridge=>play_message Gif sent:overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:25:56,846 - twitch_bot - INFO - utils/OverlayWindow=>Showing GIF: overlay_media/gifs/THANK_YOU_FOR_SUPPORT.gif
+2026-12-03 22:25:56,850 - twitch_bot - INFO - GIF background color: PySide6.QtGui.QColor()
+2026-12-03 22:26:12,044 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Catch-all-messages:/:freezermouce!freezermouce@freezermouce.tmi.twitch.tv PRIVMSG #thestreamteamwastaken :I am an up and coming competitive splatoon player/
+2026-12-03 22:26:12,045 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Message split: [':freezermouce!freezermouce@freezermouce.tmi.twitch.tv', 'PRIVMSG', '#thestreamteamwastaken', ':I', 'am', 'an', 'up', 'and', 'coming', 'competitive', 'splatoon', 'player\r']
+2026-12-03 22:26:12,047 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Detected sender: freezermouce
+2026-12-03 22:26:12,047 - twitch_bot - INFO - utils/Message_central.Message_central=>find_sender_and_msg:Doesn't start with:/%/, starts with:I
+2026-12-03 22:26:12,047 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Checking auto-so for username:freezermouce
+2026-12-03 22:26:12,048 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got main_command:
+2026-12-03 22:26:12,048 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Got params:
+2026-12-03 22:26:12,049 - twitch_bot - INFO - utils/Message_central.Message_central=>check_for_automatic_shout_out:Moment of truth:freezermouce=coolingenwastaken?(False)
+2026-12-03 22:26:12,056 - twitch_bot - INFO - commands/command_handler.Command_central=>check_auto_greetings:Auto-greetings for /freezermouce/ if they don't have default gif.
+2026-12-03 22:26:12,062 - twitch_bot - INFO - commands/command_handler.Command_central=>create_auto_shout_out:Try to create shout out for /freezermouce/
+2026-12-03 22:26:12,063 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop: - Ignoring message, not a command, missing %!
+2026-12-03 22:26:20,051 - twitch_bot - INFO - AlbotBrain:get_commands_from_db:Shutdown requested from the dashboard
+2026-12-03 22:26:20,054 - twitch_bot - INFO - AlbotBrain:shutdown:Shutdown requested, stopping all tasks...
+2026-12-03 22:26:20,055 - twitch_bot - INFO - utils/TwitchConnection=>shutdown:Shutting down TwitchConnection...
+2026-12-03 22:26:20,055 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Going to send See you later everybody! Bye-bye! <3, on behalf or (called_by_function)
+2026-12-03 22:26:20,055 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Going to send 36 characters.
+2026-12-03 22:26:20,056 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:Received See you later everybody! Bye-bye! <3 characters.
+2026-12-03 22:26:20,056 - twitch_bot - INFO - utils/TwitchConnection=>albot_msg_to_chat:AlbotKeinstein sending chat message:See you later everybody! Bye-bye! <3
+2026-12-03 22:26:21,055 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Shutting down Twitch-chat-loop
+2026-12-03 22:26:21,056 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Disconnecting from Twitch chat..
+2026-12-03 22:26:21,056 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Cleaning up message-tasks-lists
+2026-12-03 22:26:21,057 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Successfully disconnected from Twitch
+2026-12-03 22:26:21,115 - twitch_bot - INFO - AlbotBrain:shutdown:All tasks cancelled, shutting down...
+2026-12-03 22:26:21,122 - twitch_bot - INFO - utils/TwitchConnection=>start_messsage_loop:Twitch-chat-loop terminated.
+2026-12-03 22:26:21,129 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Shutting down Twitch-chat-loop
+2026-12-03 22:26:21,129 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Disconnecting from Twitch chat..
+2026-12-03 22:26:21,130 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Cleaning up message-tasks-lists
+2026-12-03 22:26:21,134 - twitch_bot - INFO - utils/TwitchConnection=>disconnect:Successfully disconnected from Twitch
